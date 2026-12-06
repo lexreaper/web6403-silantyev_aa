@@ -1,0 +1,38 @@
+{
+    "/games": {
+        "get": {
+            "data": [
+                {
+                    "name": "Minecraft",
+                    "genre": "Песочница",
+                    "year": 2011
+                },
+                {
+                    "name": "Grand Theft Auto V",
+                    "genre": "Action",
+                    "year": 2013
+                },
+                {
+                    "name": "The Witcher 3",
+                    "genre": "RPG",
+                    "year": 2015
+                },
+                {
+                    "name": "Elden Ring",
+                    "genre": "RPG (Souls-like)",
+                    "year": 2022
+                },
+                {
+                    "name": "Cyberpunk 2077",
+                    "genre": "Экшен-RPG",
+                    "year": 2020
+                }
+            ]
+        }
+    },
+    "/register": {
+        "post": {
+            "success": true
+        }
+    }
+}
