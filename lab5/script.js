@@ -102,6 +102,12 @@ form.addEventListener("submit", async function(event) {
         }
 
         showHint(formMessage, true, "Данные успешно отправлены");
+        
+        form.reset();
+
+        loginHint.textContent = "";
+        passwordHint.textContent = "";
+        agreeHint.textContent = "";
 
     } catch (error) {
         showHint(formMessage, false, "Не удалось отправить данные");
